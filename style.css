@@ -1,0 +1,422 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;800&display=swap');
+
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+body {
+    background: #fff;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo-placeholder img {
+    width: 300px;
+    margin-left: 280px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    margin-right: 280px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #222;
+}
+
+nav ul li a.active,
+nav ul li a:hover {
+    color: #e87d07;
+    font-weight: 700;
+}
+
+/* Hero section */
+.hero-image-container {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto 90px;
+  border-radius: 30px;
+  overflow: visible;
+}
+.hero-background {
+  width: 100%;
+  display: block;
+  border-radius: 30px;
+  object-fit: cover;
+  object-position: center 75%;
+    box-shadow: inset 0px 0px 1px rgba(0, 0, 0,0.5);
+  height: 450px; 
+}
+.hero-overlay {
+  position: absolute;
+  top: -31%;  
+  left: -30%; 
+  width: 70%;
+  pointer-events: none; 
+  user-select: none;
+  transform: rotate(90deg); 
+  z-index: 2;
+}
+
+.hero-text {
+    position: absolute;
+    text-align: center;
+    line-height: 45px;
+    bottom: 25px;
+    right: 150px;
+    color: white;
+    font-weight: 700;
+    text-shadow: 0 4px 4px rgb(0, 0, 0);
+}
+
+.hero-text h1 {
+    font-family: "Barlow", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 50px;
+    cursor: default;
+}
+
+.hero-text h2 {
+    font-family: "Barlow", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 40px;
+    cursor: default;
+}
+
+/* Menu cards */
+.menu {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    padding: 190px 20px 80px 0px;
+    justify-content: center;
+    
+}
+
+#textoFondo {
+  position: absolute;
+  top: 18%;
+  left: 49%;
+  transform: translate(-50%, -50%);
+  font-family: "Anton SC", sans-serif;
+  font-weight: 435;
+  font-size: 260px; 
+  color: #9f9c9c;
+  opacity: 0.15;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0; 
+}
+
+
+.card {
+    z-index: 1;
+    background-color: #ccc;
+    width: 250px;
+    border-radius: 12px;
+    padding: 90px 30px 20px; 
+    position: relative;
+    overflow: visible;
+    text-align: center;
+    box-shadow: 0px 3px 4px #00000060;
+}
+
+
+.card img {
+    width: 130px;
+    margin: 0 auto;
+    margin-top: -180px; 
+    display: block;
+    position: relative;
+    z-index: 10;
+    
+}
+
+.card #Moka{
+    width: 180px;
+    margin-top: -200px;
+}
+
+.card #CafeViene{
+    width: 150px;
+    margin-left: 35px;
+    margin-bottom: 35px;
+}
+
+.card #Frappe{
+    margin-left: 45px;
+    margin-bottom: 35px;
+}
+
+.card h3 {
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 25px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.calories {
+    font-size: 12px;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.card p {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14px;
+    text-align: justify;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.card button {
+    padding: 8px 16px;
+    background: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+    color: #e87d07;
+    cursor: pointer;
+    box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.3s;
+    margin-top: 20px;
+    
+}
+
+.card button:hover {
+    background-color: #e87d07;
+    color: white;
+}
+
+.card.featured {
+    background-color: #e87d07;
+    color: white;
+}
+
+.card.featured .star {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 30px;  
+  color: white;
+  pointer-events: none; 
+  user-select: none;
+}
+
+.card.featured button {
+    background-color: white;
+    color: #e87d07;
+}
+
+.card.featured .calories,
+.card.featured p {
+    color: #fffaf4;
+}
+
+.card.featured button:hover {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+}
+
+/* Philosophy section */
+.philosophy {
+    max-width: 1200px;
+    margin: 0 auto 100px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.text-block {
+    flex: 1;
+}
+
+.text-block h2 {
+    font-family: "Anton SC", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: #bbb;
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.text-block p {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #000000;
+}
+
+.text-block p strong {
+    font-weight: 600;
+}
+
+.highlight {
+    color: #e87d07;
+}
+
+.icons {
+    display: flex;
+    margin-left: 70px;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+
+.icon-item p{
+    
+    text-align: center;
+    line-height: 20px;
+    font-size: 20px;
+    color: #777;
+}
+
+.icon-item img {
+    width: 70px;
+    height: auto;
+    margin-left: 10px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.image-block {
+    flex: 1;
+    text-align: center;
+}
+
+.image-block img {
+    max-width: 600px;
+    height: auto;
+    display: inline-block;
+    object-fit: contain;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(to right, #e87d07 15%,#4A2312 64%);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 50px;
+    flex-wrap: wrap;
+}
+
+.footer-left {
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 1.6;
+    flex: 1 1 250px;
+    cursor: default;
+    margin-left: 300px;
+}
+
+.footer-left a {
+    
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.footer-right {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    flex: 1 1 300px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.footer-logo img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a img {
+    width: 40px;
+    filter: brightness(0) invert(1);
+    transition: filter 0.3s;
+}
+
+.social-icons a:hover img {
+    filter: brightness(0.7) invert(0.7);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .menu, .philosophy {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        gap: 40px;
+    }
+
+    .philosophy {
+        gap: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .footer-right {
+        align-items: center;
+    }
+}
